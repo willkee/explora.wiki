@@ -6,7 +6,7 @@
 * Certain features are limited to logged in users
   * Posting a question
   * Answering a question
-  * Upvoting a question or answer
+  * Upvoting an answer
 
 ## 2. Hosting on Heroku
 
