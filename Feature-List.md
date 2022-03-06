@@ -25,6 +25,6 @@
 * Any user (logged in or not) may view existing topics and the questions within each topic
 
 ## 6. Upvotes
-* A logged in user may upvote an existing question or answer
-* Any user (logged in or not) may view the number of upvotes for a question or answer
-* A logged in user may choose to remove their upvote if they had previously upvoted an entry
+* A logged in user may upvote an existing answer
+* Any user (logged in or not) may view the number of upvotes for an answer
+* A logged in user may choose to remove their upvote if they had previously upvoted an answer
