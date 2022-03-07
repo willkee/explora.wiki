@@ -22,3 +22,6 @@ You can find a list of the API routes here that users can navigate to in a dynam
 
 You can find a list of frontend routes here that renders a different page for navigation.
 
+## [Wireframes](https://github.com/willkee/explora/wiki/Wireframes)
+
+Planning screenshots for the design of the website.
