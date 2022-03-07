@@ -24,6 +24,8 @@
 | createdAt   | timestamp    | not null              |
 | updatedAt   | timestamp    | not null              |
 
+* ownerId references users table
+
 ## answers
 
 | column name | data type | details               |
@@ -34,3 +36,6 @@
 | answer      | text      | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
+
+* userId references users table
+* questionId references question tables
