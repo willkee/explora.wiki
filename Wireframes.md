@@ -16,16 +16,16 @@
 
 ## View Question (Not Owner)
 
-![Question (not owner)](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/question-notowner.png)
+![Question (not owner)](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/question-not-owner-2.png)
 
 ## View Question (Owner)
 
-![Question (owner)](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/question-owner.png)
+![Question (owner)](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/question-owner-2.png)
 
 ## Add Question
 
-![Add Question](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/add-question.png)
+![Add Question](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/add-question-2.png)
 
 ## Edit Question
 
-![Edit Question](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/edit-question.png)
+![Edit Question](https://github.com/willkee/explora/blob/main/frontend/public/wireframes/edit-question-2.png)
