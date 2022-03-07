@@ -1,3 +1,36 @@
 [Database Schema (Link to dbdiagram.io)](https://dbdiagram.io/d/62229b2b54f9ad109a61a537)
 
 ![Database Schema](https://i.ibb.co/kgBP3yC/explora-database-schema.png)
+
+## users
+
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | integer       | not null, primary key |
+| username       | varchar(50)   | not null, unique      |
+| email          | varchar(255)  | not null, unique      |
+| hashedPassword | binary string | not null              |
+| createdAt      | timestamp     | not null              |
+| updatedAt      | timestamp     | not null              |
+
+## questions
+
+| column name | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| ownerId     | integer      | not null, foreign key |
+| title       | varchar(255) | not null              |
+| description | text         |                       |
+| createdAt   | timestamp    | not null              |
+| updatedAt   | timestamp    | not null              |
+
+## answers
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| questionId  | integer   | not null, foreign key |
+| answer      | text      | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
