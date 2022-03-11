@@ -46,3 +46,16 @@ The owner of a question can delete their post.
 
 (Note: There is no option to edit an answer because it is undesirable to allow a user to edit their answer after other users have the ability to upvote said answer.)
 
+## Upvotes
+
+Any user (logged in or out) may view the number of upvotes for a single answer.
+
+* `GET /api/answers/:answerId/upvotes`
+
+A logged in user can upvote an existing answer.
+
+* `POST /api/answers/:answerId/upvotes`
+
+A logged in user that has upvote an answer can remove their upvote.
+
+* `DELETE /api/upvotes/:upvoteId`
