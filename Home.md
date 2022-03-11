@@ -6,9 +6,13 @@ This site will be based off of Quora.
 
 Explora is a site where ask questions about anything related to travel or to help fellow travelers by answering questions. Users can upvote the best answers to the top so the more accurate and detailed the better!
 
+## [Feature Demo](https://github.com/willkee/explora/wiki/Demo)
+
+This will show a brief demonstration of some of the site's features.
+
 ## [Feature List](https://github.com/willkee/explora/wiki/Feature-List)
 
-Here is where you can find a list of features that the site provides, and to mee the requirements for MVPs (Minimum Viable Product).
+Here is where you can find a list of features that the site provides, and to meet the requirements for MVPs (Minimum Viable Product).
 
 ## [Database Schema](https://github.com/willkee/explora/wiki/Database-Schema)
 
