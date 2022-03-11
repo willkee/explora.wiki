@@ -38,4 +38,18 @@
 | updatedAt   | timestamp | not null              |
 
 * userId references users table
-* questionId references question tables
+* questionId references questions tables
+
+## upvotes
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| answerId    | integer   | not null, foreign key |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
+
+
+* userId references users table
+* answerId references answers tables
