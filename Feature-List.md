@@ -21,10 +21,7 @@
 * Any user (logged in or not) may view existing answers to questions
 * A logged in user may delete an answer if they are the owner
 
-## 5. Topics
-* Any user (logged in or not) may view existing topics and the questions within each topic
-
-## 6. Upvotes
+## 5. Upvotes
 * A logged in user may upvote an existing answer
 * Any user (logged in or not) may view the number of upvotes for an answer
 * A logged in user may choose to remove their upvote if they had previously upvoted an answer
