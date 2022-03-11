@@ -1,6 +1,6 @@
 [Database Schema (Link to dbdiagram.io)](https://dbdiagram.io/d/62229b2b54f9ad109a61a537)
 
-![Database Schema](https://github.com/willkee/explora/blob/main/frontend/public/images/updated-schema-3-10-22.png)
+![Database Schema](https://github.com/willkee/explora/blob/main/frontend/public/images/updated-schema-3-11-2022.png)
 
 ## users
 
