@@ -1,3 +1,7 @@
+## Log In / Log Out
+
+[![log-in-demo.gif](https://s7.gifyu.com/images/log-in-demo.gif)](https://gifyu.com/image/SMrtz)
+
 ## Create Question
 
 [![question-create.gif](https://s7.gifyu.com/images/question-create.gif)](https://gifyu.com/image/SMrrz)
