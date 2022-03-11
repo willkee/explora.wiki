@@ -2,6 +2,10 @@
 
 [![log-in-demo.gif](https://s7.gifyu.com/images/log-in-demo.gif)](https://gifyu.com/image/SMrtz)
 
+## Sign Up
+
+[![sign-up.gif](https://s7.gifyu.com/images/sign-up.gif)](https://gifyu.com/image/SMrtW)
+
 ## Create Question
 
 [![question-create.gif](https://s7.gifyu.com/images/question-create.gif)](https://gifyu.com/image/SMrrz)
