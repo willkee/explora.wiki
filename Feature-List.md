@@ -17,11 +17,11 @@
 * A logged in user may delete a question if they are the owner
 
 ## 4. Answers
-* A logged in user may post a new answer to an existing question
+* A logged in user may post a new answer to an existing question (but not their own question)
 * Any user (logged in or not) may view existing answers to questions
 * A logged in user may delete an answer if they are the owner
 
 ## 5. Upvotes
-* A logged in user may upvote an existing answer
+* A logged in user may upvote an existing answer (but not their own answer)
 * Any user (logged in or not) may view the number of upvotes for an answer
 * A logged in user may choose to remove their upvote if they had previously upvoted an answer
